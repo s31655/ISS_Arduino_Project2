@@ -1,0 +1,57 @@
+{
+  "board": "Arduino Uno / AlphaBot LAB2",
+  "captured": "2026-12-03",
+  "eeprom_start_address": 979,
+  "eeprom_format": "profile byte, marker byte, five white uint16 LE, five black uint16 LE",
+  "raw_eeprom_bytes": [
+    0,
+    194,
+    173,
+    3,
+    157,
+    3,
+    50,
+    3,
+    48,
+    3,
+    153,
+    2,
+    204,
+    0,
+    220,
+    0,
+    192,
+    0,
+    165,
+    0,
+    139,
+    0
+  ],
+  "sensors_left_to_right": [
+    {
+      "sensor": "IR1",
+      "white_raw": 941,
+      "black_raw": 204
+    },
+    {
+      "sensor": "IR2",
+      "white_raw": 925,
+      "black_raw": 220
+    },
+    {
+      "sensor": "IR3",
+      "white_raw": 818,
+      "black_raw": 192
+    },
+    {
+      "sensor": "IR4",
+      "white_raw": 816,
+      "black_raw": 165
+    },
+    {
+      "sensor": "IR5",
+      "white_raw": 665,
+      "black_raw": 139
+    }
+  ]
+}
